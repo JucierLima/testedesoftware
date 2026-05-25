@@ -1,0 +1,92 @@
+[
+  {
+    "id": "espresso",
+    "name": "Espresso Clássico",
+    "description": "A pureza do café em uma xícara intensa, com aroma tostado e corpo equilibrado.",
+    "category": "hot",
+    "price": 8.5,
+    "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80",
+    "tags": ["Intenso", "Sem leite"]
+  },
+  {
+    "id": "cappuccino",
+    "name": "Cappuccino Premium",
+    "description": "Espuma aveludada, espuma de leite perfeita e notas de cacau para uma experiência reconfortante.",
+    "category": "hot",
+    "price": 16.0,
+    "image": "https://images.unsplash.com/photo-1517685352821-92cf88aee5a5?auto=format&fit=crop&w=900&q=80",
+    "tags": ["Creme", "Canela"]
+  },
+  {
+    "id": "latte-macchiato",
+    "name": "Latte Macchiato",
+    "description": "Camadas suaves de leite com um toque de café, ideal para momentos tranquilos.",
+    "category": "hot",
+    "price": 17.5,
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+    "tags": ["Leite", "Aveludado"]
+  },
+  {
+    "id": "mocha-deluxe",
+    "name": "Mocha Deluxe",
+    "description": "Combinação de café espresso com chocolate belga, chantilly leve e raspas crocantes.",
+    "category": "hot",
+    "price": 19.0,
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+    "tags": ["Chocolate", "Doce"]
+  },
+  {
+    "id": "iced-latte",
+    "name": "Iced Latte Clássico",
+    "description": "Café gelado com leite frio, perfeito para refrescar a rotina com suavidade.",
+    "category": "cold",
+    "price": 18.0,
+    "image": "https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=900&q=80",
+    "tags": ["Gelado", "Leite"]
+  },
+  {
+    "id": "cold-brew",
+    "name": "Cold Brew Artesanal",
+    "description": "Extração lenta e sabor suave, servido com gelo e notas de caramelo natural.",
+    "category": "cold",
+    "price": 20.0,
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+    "tags": ["Lento", "Suave"]
+  },
+  {
+    "id": "affogato-frappe",
+    "name": "Affogato Frappe Especial",
+    "description": "Café espresso gelado com sorvete de baunilha e calda de caramelo.",
+    "category": "cold",
+    "price": 22.5,
+    "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80",
+    "tags": ["Sobremesa", "Gelado"]
+  },
+  {
+    "id": "croissant-amendoas",
+    "name": "Croissant de Amêndoas",
+    "description": "Massa folhada crocante com recheio de amêndoas torradas e mel natural.",
+    "category": "food",
+    "price": 14.5,
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+    "tags": ["Folhado", "Doce"]
+  },
+  {
+    "id": "brownie-chocolate",
+    "name": "Brownie de Chocolate",
+    "description": "Brownie úmido com chocolate intenso e finalização de lascas crocantes.",
+    "category": "food",
+    "price": 12.0,
+    "image": "https://images.unsplash.com/photo-1532634896-26909d0d3bb7?auto=format&fit=crop&w=900&q=80",
+    "tags": ["Chocolate", "Sobremesa"]
+  },
+  {
+    "id": "pao-de-queijo",
+    "name": "Pão de Queijo Tradicional",
+    "description": "Pão de queijo quentinho com recheio cremoso e sabor nostálgico brasileiro.",
+    "category": "food",
+    "price": 11.0,
+    "image": "https://images.unsplash.com/photo-1604908177522-15d7fa805f37?auto=format&fit=crop&w=900&q=80",
+    "tags": ["Salgado", "Quentinho"]
+  }
+]
